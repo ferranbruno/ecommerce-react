@@ -1,0 +1,41 @@
+{
+  "store_info": [
+    {
+      "id": 1,
+      "name": "Coffee R Us",
+      "description": "Your premium destination for artisanal coffee beans from around the world. We source directly from farmers to bring you the freshest, most flavorful coffee experiences.",
+      "phone_number": "(555) 123-4567",
+      "email": "hello@coffeerus.com",
+      "address": "123 Brew Ave, Coffee City, CC 12345"
+    }
+  ],
+  "products": [
+    {
+      "id": 2,
+      "name": "House Blend Supreme",
+      "description": "Dark Roast with rich chocolate flavor and smoky finish. Our signature blend.",
+      "origin": "Vietnam",
+      "price": 12.99,
+      "roast_level": "Dark",
+      "in_stock": true
+    },
+    {
+      "id": 3,
+      "name": "Ethiopian Yirgacheffe",
+      "description": "Light Roast with floral aroma and citrus notes. Complex and elegant.",
+      "origin": "Ethiopia",
+      "price": 18.99,
+      "roast_level": "Light",
+      "in_stock": true
+    },
+    {
+      "id": 4,
+      "name": "Sumatra Mandheling",
+      "description": "Full-bodied with earthy notes and low acidity. Bold and smooth.",
+      "origin": "Indonesia",
+      "price": 16.99,
+      "roast_level": "Dark",
+      "in_stock": false
+    }
+  ]
+}
